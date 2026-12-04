@@ -114,7 +114,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter", 
+                                "sister", "grandmother", "grandma", "niece", "daughter", 
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "gender", "transperson", "non-binary"],
                             "wordlist_no": ["kvinne", 
@@ -127,7 +127,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "wife", "wives"],
+                            "wordlist_en": ["aunt", "aunts", "wife", "wives", "mother", "mothers"],
                             "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
                         },
                         {
@@ -155,7 +155,7 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "((([termlist5_51a] | [termlist5_51b]) | ([termlist5_51c] & ([termlist5_51d] | [termlist5_51e]))) & ([termlist5_51f] | [termlist5_51f2] | ([termlist5_51g] & ([termlist5_51h] | [termlist5_51h2])) | ([termlist5_51i] & ([termlist5_51j] | [termlist5_51k]))))",
+                    "logic_rule": "((([termlist5_51a] | [termlist5_51b]) | ([termlist5_51c] & ([termlist5_51d] | [termlist5_51e])) | [termlist5_51e2]) & ([termlist5_51f] | [termlist5_51f2] | ([termlist5_51g] & ([termlist5_51h] | [termlist5_51h2])) | ([termlist5_51i] & ([termlist5_51j] | [termlist5_51k]))) | [termlist5_51b2])",
                     "sentence_split": true,
                     "termlists": [
                         {
@@ -164,7 +164,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter",
+                                "sister", "grandmother", "grandma", "niece", "daughter",
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "glass ceiling", "sexual and gender"],
                             "wordlist_no": ["kvinne", 
@@ -177,8 +177,16 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "wife", "wives"],
+                            "wordlist_en": ["aunt", "aunts", "wife", "wives", "mother", "mothers"],
                             "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
+                        },
+                        {
+                            "termlist_name": "termlist5_51b2",
+                            "formatting_rule": "trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["advancement of women"],
+                            "wordlist_no": []
                         },
                         {
                             "termlist_name": "termlist5_51c",
@@ -193,7 +201,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["parit", "equal", "equit", "balanc", "divide", "based", "bias", "factor", "distribution", "characteristic", "difference", "discriminat"],
+                            "wordlist_en": ["parit", "equal", "equit", "balanc", "divide", "bias", "factor", "distribution", "characteristic", "difference", "discriminat"],
                             "wordlist_no": ["likeverd", "likhe", "rettferd", "balanse", "skille", "basert", "bias", "faktor", "distribusjon", "karakteristik", "forskjell", "skilnad", "ulikskap", "diskrimin"]
                         },
                         {
@@ -204,13 +212,21 @@
                             "wordlist_en": ["gap"],
                             "wordlist_no": ["gap"]
                         },
+                        {
+                            "termlist_name": "termlist5_51e2",
+                            "formatting_rule": "trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["genderbased", "gender-based", "gender based", "sex based", "sex-based", "sexbased"],
+                            "wordlist_no": []
+                        },
                         
                         {
                             "termlist_name": "termlist5_51f",
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["vote", "voting", "manager", "dean", "politician", "management role", "management position", "upper management", "legislator", "member of congress", "head of state", "member of parliament", "presiden", "mayor", "career", "advancement"],
+                            "wordlist_en": ["vote", "voting", "manager", "dean", "politician", "management role", "management position", "upper management", "legislator", "member of congress", "head of state", "member of parliament", "presiden", "mayor", "career"],
                             "wordlist_no": ["valgdelta", "valdeltak", "ledelse", "leiing", "dekan", "rektor", "ceo", "direktør", "sjef", "politiker", "politikar", "folkeval", "stortingsrepresentant", "stortingsmedlem", "parlamentsmedlem", "lovgiv", "kongressmedlem", "statsoverho", "president", "statsminister", "regjeringsmedlem", "statsråd", "ordfører", "ordførar", "karriere", "opprykk", "forfremm", "avansement"]
                         },
                         {
@@ -250,7 +266,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["participat", "involv", "represent", "engag", "voice", "quota", "promotion"],
+                            "wordlist_en": ["participat", "involvement", "represent", "engag", "voice", "quota", "promotion"],
                             "wordlist_no": ["delta", "medvirk", "medverk", "involver", "represent", "engasje", "posisjon", "stemme", "kvote", "opprykk", "forfremm", "karriere", "avansement", "innflyt", "påvirkning", "påverknad"]
                         },
                         {
@@ -273,7 +289,7 @@
                 },
                 {
                     "number": 2,
-                    "logic_rule": "(([termlist5_52a] | ([termlist5_52b] & ([termlist5_52c] | [termlist5_52d] | ([termlist5_52e] & [termlist5_52f])))) & ([termlist5_52g] | [termlist5_52g2] | ([termlist5_52h] & ([termlist5_52i] | [termlist5_52i2])) | ([termlist5_52j] & [termlist5_52k])))",
+                    "logic_rule": "(([termlist5_52a] | ([termlist5_52b] & ([termlist5_52c] | [termlist5_52d] | ([termlist5_52e] & [termlist5_52f])))) & ([termlist5_52g] | [termlist5_52g2] | ([termlist5_52h] & ([termlist5_52i] | [termlist5_52i2])) | ([termlist5_52j] & [termlist5_52k])) | ([termlist5_52b] & [termlist5_52e2]))",
                     "sentence_split": true,
                     "termlists": [
                         {
@@ -298,7 +314,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter",  
+                                "sister", "grandmother", "grandma", "niece", "daughter",  
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "sexual and gender"],
                             "wordlist_no": ["kvinne", 
@@ -311,7 +327,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "wife", "wives"],
+                            "wordlist_en": ["aunt", "aunts", "wife", "wives", "mother", "mothers"],
                             "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
                         },
                         {
@@ -321,6 +337,14 @@
                             "case": false,
                             "wordlist_en": ["gender", "transperson", "non-binary", "sex", "sexes"],
                             "wordlist_no": ["transperson", "kjønn.*"]
+                        },
+                        {
+                            "termlist_name": "termlist5_52e2",
+                            "formatting_rule": "trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["advancement of women"],
+                            "wordlist_no": []
                         },
                         {
                             "termlist_name": "termlist5_52f",
@@ -335,7 +359,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["vote", "voting", "manager", "dean", "politician", "management role", "management position", "upper management", "legislator", "member of congress", "head of state", "member of parliament", "presiden", "mayor", "career", "advancement"],
+                            "wordlist_en": ["vote", "voting", "manager", "dean", "politician", "management role", "management position", "upper management", "legislator", "member of congress", "head of state", "member of parliament", "presiden", "mayor", "career"],
                             "wordlist_no": ["valgdelta", "leiing", "dekan", "rektor", "ceo", "direktør", "sjef", "politiker", "politikar", "folkeval", "stortingsrepresentant", "parlamentsmedlem", "lovgiv", "kongressmedlem", "statsoverho", "president", "statsminister", "regjering", "statsråd", "ordfører", "ordførar", "karriere", "opprykk", "forfremm", "avansement"]
                         },
                         {
@@ -375,7 +399,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["participat", "involv", "represent", "engag", "position", "voice", "quota", "promotion"],
+                            "wordlist_en": ["participat", "involvement", "represent", "engag", "position", "voice", "quota", "promotion"],
                             "wordlist_no": ["delta", "medvirk", "medverk", "involver", "represent", "engasje", "posisjon", "stemme", "kvote", "opprykk", "forfremm", "karriere", "avansement", "innflyt", "påvirkning", "påverknad"]
                         },
                         {
@@ -403,7 +427,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["usage", "utili", "adoption", "diffusion", "skills", "competenc", "confidence", "aquisition", "capab", "engagement", "participation"],
+                            "wordlist_en": ["usage", "utili", "adoption", "diffusion", "skills", "competenc", "confidence", "aquisition", "capab"],
                             "wordlist_no": ["tilgang til", "tilgang på", "tilgjenge til", "spredning", "spreiing", "utbredelse", "utbreiing", "mestring", "meistring", "kompetanse", "ferdighe"]
                         },
                         {
@@ -444,7 +468,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter", 
+                                "sister", "grandmother", "grandma", "niece", "daughter", 
                                 "pregnan", "maternity", "maternal", "lesbian", "gender", "transperson", "non-binary"],
                             "wordlist_no": ["kvinne", 
                                 "søster", "søstre", "syster", "systre", "mødre", "bestemor", "mormor", "farmor", "niese", "datter", "dotter", 
@@ -456,7 +480,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "sex", "sexes", "wife", "wives"],
+                            "wordlist_en": ["aunt", "aunts", "sex", "sexes", "wife", "wives", "mother", "mothers"],
                             "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "jenters", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
                         },
                         {
@@ -500,7 +524,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["agreement", "convention", "directive", "framework", "governance", "judicial", "judiciary",  "legislat", "policy", "policies", "statute", "treaty", "treaties"],
+                            "wordlist_en": ["agreement", "convention", "directive", "framework", "governance", "judicial", "judiciary",  "legislat", "policies", "statute", "treaty", "treaties"],
                             "wordlist_no": ["avtal", "overenskomst", "overeinskomst", "konvensjon", "direktiv", "rammeverk", "juridisk", "lovgjev", "lovgiv", "lovfest", "politikk", "retningsli", "handlingsplan", "strategi", "regulering", "forskrift", "føresegn", "vedtekt", "regel", "regler", "reglar", "traktat"]
                         },
                          {
@@ -508,7 +532,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["law", "laws", "legal", "rule", "rules"],
+                            "wordlist_en": ["law", "laws", "legal", "rule", "rules", "policy"],
                             "wordlist_no": ["lov", "lover", "lovar"]
                         },
                         {
@@ -525,7 +549,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter", 
+                                "sister", "grandmother", "grandma", "niece", "daughter", 
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "gender", "transperson", "non-binary"],
                             "wordlist_no": ["kvinne", 
@@ -538,7 +562,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "sex", "sexes", "wife", "wives"],
+                            "wordlist_en": ["aunt", "aunts", "sex", "sexes", "wife", "wives", "mother", "mothers"],
                             "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
                         },
                         {
@@ -546,7 +570,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["autonomy", "genderbased", "gender-based", "gender based", "capacity", "decision-making", "discriminat", "economic strength", "emancipat", "empower", "exclusion", "freedom", "impair", "independence", "liberation", "personal priorit", "personal strength", "personal development", "political strength", "rights", "self concept", "self confidence", "self efficacy", "violence"],
+                            "wordlist_en": ["autonomy", "genderbased", "gender-based", "gender based", "capacity", "decision-making", "discriminat", "economic strength", "emancipat", "empower", "exclusion", "freedom", "impair", "independence", "personal priorit", "personal strength", "personal development", "political strength", "rights", "self concept", "self confidence", "self efficacy", "violence"],
                             "wordlist_no": ["autonomi", "balanse", "bias", "empowerment", "muliggjøre", "mogeleggjer", "gjere mogeleg", "gjøre mulig", "frigjør", "frigjer", "emansiper", "frihet", "fridom", "mogeleghei", "mulighet", "personlig utvikling", "personleg utvikling", "politisk styrke", "makt", "selvbilde", "sjølvbilet", "selvtillit", "sjølvtillit", "meistring", "mestring", "rettighe", "rettferd", "likestilling"]
                         },
                         {
@@ -554,7 +578,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["power"],
+                            "wordlist_en": ["power", "liberation"],
                             "wordlist_no": ["stilling"]
                         }
                     ]
@@ -602,7 +626,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter", 
+                                "sister", "grandmother", "grandma", "niece", "daughter", 
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "gender", "transperson", "non-binary"],
                             "wordlist_no": ["kvinne", 
@@ -615,7 +639,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "sex", "sexes", "wife", "wives"],
+                            "wordlist_en": ["aunt", "aunts", "sex", "sexes", "wife", "wives", "mother", "mothers"],
                             "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
                         },
                         {
@@ -623,7 +647,7 @@
                             "formatting_rule": "trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["autonomy", "balanc", "bias", "based", "capasity", "decision-making", "discriminat", "divide", "diversit", "economic strength", "emancipat", "empower", "equal", "equit", "exclusion", "freedom", "gap", "impair", "inclusion", "independence", "liberation", "parit", "personal priorit", "personal strength", "personal development", "political strength", "power", "rights", "self concept", "self confidence", "self efficacy", "violence"],
+                            "wordlist_en": ["autonomy", "balanc", "bias", "based", "capasity", "decision-making", "discriminat", "divide", "diversit", "economic strength", "emancipat", "empower", "equal", "equit", "exclusion", "freedom", "gap", "impair", "inclusion", "independence", "parit", "personal priorit", "personal strength", "personal development", "political strength", "power", "rights", "self concept", "self confidence", "self efficacy", "violence"],
                             "wordlist_no": ["autonomi", "balanse", "bias", "empowerment", "muliggjøre", "mogeleggjer", "gjere mogeleg", "gjøre mulig", "frigjør", "frigjer", "emansiper", "frihet", "fridom", "mogeleghei", "mulighet", "personlig utvikling", "personleg utvikling", "politisk styrke", "makt", "selvbilde", "sjølvbilet", "selvtillit", "sjølvtillit", "meistring", "mestring", "rettighe", "rettferd", "likestilling" ]
                         },
                         {
@@ -631,7 +655,7 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["gap", "power"],
+                            "wordlist_en": ["gap", "power", "liberation"],
                             "wordlist_no": ["stilling"]
                         },
                         {
