@@ -19,8 +19,13 @@
                             "case": false,
                             "wordlist_en": ["family caregiv", "reproductive labo", "reproductive work", "kin work", "kinwork", "motherwork", 
                                     "household management", "household administration", "housework", "household work", "household labo", "household task", "household chore", "household duties", 
-                                    "domestic task", "domestic chore", "domestic duties", "domestic responsibilit", "domestic division of labo"],
-                            "wordlist_no": []
+                                    "domestic task", "domestic chore", "domestic duties", "domestic responsibilit", 
+                                    "domestic division of labo"],
+                            "wordlist_no": ["familieomsorg", "familieomsorg", "omsorgsarbeid i familien", "uformell omsorg", "pårørendeomsorg",
+                                    "reproduktivt arbeid", "kinwork", "omsorgsarbeid i slekten", "morsarbeid", "mødrearbeid", "morarbeid",
+                                    "husholdningsledelse", "husholdningsadministrasjon", "husarbeid", "husholdningsarbeid", "husholdningsoppgav", "husholdningsplikt", "gjøremål i hjemmet",
+                                    "huslige oppgav", "husarbeidsoppgav", "huslige plikt", "huslig ansvar", 
+                                    "kjønnsdeling av husarbeid", "arbeidsdeling i hjemm", "fordeling av husarbeid"]
                         },
                         {
                             "termlist_name": "termlist5_4b",
@@ -30,7 +35,9 @@
                             "wordlist_en": ["informal", "unpaid", "without pay", "with no pay", 
                                     "time use survey", "time use statistic", "time use data", "time-use survey", "time-use statistic", "time-use data",
                                     "gender"],
-                            "wordlist_no": []
+                            "wordlist_no": ["uformel", "ubetalt", "uten lønn", "ulønne", "ikke-betalt", "ikke-inntektsgivende",
+                                    "tidsbruksundersøkelse", "tidsundersøkelse", "tidsbruksdata",
+                                    "kjønn"]
                         },
                         {
                             "termlist_name": "termlist5_4c",
@@ -38,7 +45,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["care", "caring", "carer.*", "caregiv.*"],
-                            "wordlist_no": []
+                            "wordlist_no": [".*omsorg.*", ".*pleie", "pleie.*", "pleiearbeid.*"]
                         },
                         {
                             "termlist_name": "termlist5_4d",
@@ -46,7 +53,7 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["invisible", "division of"],
-                            "wordlist_no": []
+                            "wordlist_no": ["usynlig", "kjønnsdeling", "fordeling av"]
                         },
                         {
                             "termlist_name": "termlist5_4e",
@@ -55,15 +62,22 @@
                             "case": false,
                             "wordlist_en": ["household responsibilit", "domestic work", "domestic labo", "domestic management", "manage the home", 
                                     "childcare", "caregiv", "eldercare", "parenting"],
-                            "wordlist_no": []
+                            "wordlist_no": ["husholdningsledelse", "husholdningsadministrasjon", "husarbeid", "husholdningsarbeid", "husholdningsoppgav", "husholdningsplikt", "gjøremål i hjemmet",
+                                    "huslige oppgav", "husarbeidsoppgav", "huslige plikt", "huslig ansvar",
+                                    "barneomsorg",  "barnetilsyn", "omsorg", "foreldreskap", "foreldreansvar", "foreldrepraksis", "barneoppdragels" 
+                                    ]
                         },
                         {
                             "termlist_name": "termlist5_4f",
-                            "formatting_rule": "no_left_trunc",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["child", "elders", "elderly", "disabled", "dependent", "sick"],
-                            "wordlist_no": []
+                            "wordlist_en": ["child.*", "elder", "elders", "elderly", 
+                                "disabled", "dependent", 
+                                "sick"],
+                            "wordlist_no": ["barn.*", "born", "eldre", "de gamle", 
+                                "ufør.*", "funksjonshem.*", "funksjonsnedsett.*", "nedsatt funksjonsevne.*", "avhengig.*", "pleietreng.*", "omsorgstreng.*", 
+                                "kronisk syk.*", "syk", "sykt", "syke", "sykemel.*"]
                         }, 
                         {
                             "termlist_name": "termlist5_4g",
@@ -307,13 +321,13 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter", "wife", "wives", 
+                                "grandmother", "grandma", "daughter", 
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "gender", "transperson", "non-binary"],
                             "wordlist_no": ["kvinne", 
                                 "søster", "syster", "mødre", "bestemor", "mormor", "farmor", "niese", "datter", "dotter", 
                                 "gravid", "svangerskap",
-                                "lesbisk", "lesbe", "transperson", "transkjønn", "ikke-binær", "ikkje-binær"]
+                                "lesbisk", "transperson", "transkjønn", "ikke-binær", "ikkje-binær"]
                         }
                         ,{
                             "termlist_name": "termlist5_women2",
@@ -321,8 +335,8 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "sex", "sexes"],
-                            "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
+                            "wordlist_en": ["wife", ".*wives", "sister.*", "mother.*", "niece.*", "aunt", "aunts", "sex", "sexes"],
+                            "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "lesbe", "kjønn.*"]
                         }
                     ]
                 },
@@ -398,13 +412,13 @@
                             "na": false,
                             "case": false,
                             "wordlist_en": ["women", "woman", "girl", "female", 
-                                "sister", "mother", "grandmother", "grandma", "niece", "daughter", "wife", "wives", 
+                                "grandmother", "grandma", "daughter", 
                                 "pregnan", "maternity", "maternal", 
                                 "lesbian", "gender", "transperson", "non-binary"],
                             "wordlist_no": ["kvinne", 
                                 "søster", "syster", "mødre", "bestemor", "mormor", "farmor", "niese", "datter", "dotter", 
                                 "gravid", "svangerskap",
-                                "lesbisk", "lesbe", "transperson", "transkjønn", "ikke-binær", "ikkje-binær"]
+                                "lesbisk", "transperson", "transkjønn", "ikke-binær", "ikkje-binær"]
                         }
                         ,{
                             "termlist_name": "termlist5_women2",
@@ -412,8 +426,8 @@
                             "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": ["aunt", "aunts", "sex", "sexes"],
-                            "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "kjønn.*"]
+                            "wordlist_en": ["wife", ".*wives", "sister.*", "mother.*", "niece.*", "aunt", "aunts", "sex", "sexes"],
+                            "wordlist_no": ["dame", "damer", "pike", "piker", "jente", "jenter", "mor", "mora", "moren", "kone", "kona", "lesbe", "kjønn.*"]
                         }
                     ]
                 }
