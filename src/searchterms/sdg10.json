@@ -1,5 +1,5 @@
 {
-    "name": "sdg10",
+ "name": "sdg10",
     "number": 10,
     "generated_datetime": "20-05-2026 12:34:54",
     "pre-search": [],
@@ -9,30 +9,41 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "(([termlist10_1a] & [termlist10_1b]) | ([termlist10_1c]))",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_1a",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["bottom 40%", "bottom 40 percent", "bottom 40 per cent", "the poor", "the poorest", "low wage", "rural poor", "urban poor", 
+                            "working poor", "destitute", "low income", "extreme poor", "extreme poverty",
+                            "severe poor", "severe poverty", "abjectly poor", "abject poverty", "absolutely poor", "absolute poverty", "impoverished", "multidimensionally poor", "multidimensional poverty",
+                            "poor household", "poor households", "poor community", "poor communities"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_1b",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["income growth", "per capita consumption", "per capita income", "income per capita", "inclusive econom", "welfare aggregat", "shared prosperit", "welfare distribution", "inclusive growth",
+                            "income secur", "income equalit", "income stabilit", "microfinanc", "pro poor growth", "propoor growth", "pro poor econom", "propoor econom", "financial selfrelian", "financial self relianc", "economic equalit",
+                            "economic wellbeing", "economic well being", "financial equalit", "financial wellbeing", "financial well being", "economic selfrelianc", "economic self relianc", "income convergenc","economic independenc",
+                            "financial independenc", "income inequalit", "income insecurit", "income gap", "income uncertaint", "income polarization", "income polarisation", "income instabilit", "earning instabilit",
+                            "economic inequalit", "income disparit", "gini index"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_1c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["anti-poverty", "anti poverty", "antipoverty", "out of poverty", "poverty lending", "poverty reduc", "poverty alleviat", "poverty lessen", "poverty decreas", "poverty narrow", "poverty mitigat",
+                            "poverty curb", "poverty overcom", "poverty eradicat", "poverty fight", "reduce poverty", "reducing poverty", "alleviate poverty", "alleviating poverty","lessen poverty", "lessening poverty", "decrease poverty",
+                            "decrease poverty","narrow poverty", "narrowing poverty", "mitigate poverty", "mitigating poverty", "curb poverty", "curbing poverty", "overcome poverty", "overcoming poverty", "eradicate poverty",
+                            "eradicating poverty", "fighting poverty", "fight poverty"],
                             "wordlist_no": []
                         }
                     ]
@@ -42,32 +53,71 @@
         {
             "name": "2",
             "phrases": [
+                
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "([termlist10_2a])",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_2a",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["social inclu", "economic inclu", "political inclu", "societal inclu", "financial inclu", "socio-economic inclu", "socioeconomic inclu", "religious inclu", "social integrat",
+                            "economic integrat", "political integrat", "socio-economic integrat", "socioeconomic integrat", "financial integrat", "social equal", "economic equal", "political equal", "societal equal",
+                            "socio-economic equal", "socioeconomic equal", "social activit", "societal activit", "financial activit", "political activit", "social participat", "economic participat",
+                            "political participat", "societal participat", "financial participat", "socio-economic participat", "socioeconomic participat", "horizontal inequal", "horizontal exclu", "horizontal marginal",
+                            "horizontal vulnerab", "social exclu", "economic exclu", "political exclu", "social marginal", "economic marginal", "political marginal", "societal exclu", "societal marginal",
+                            "intersectional exclu", "intersectional vulnerab", "intersectional oppression", "financial exclu", "social inequal", "economic inequal", "political inequal", "societal inequal",
+                            "socio-economic inequal", "socioeconomic inequal", "socio-economic marginal", "socioeconomic marginal", "socio-economic exclu", "socioeconomic exclu", "social inactivit", "economic inactivit",
+                            "financial inactivit","political inactivit", "societal inactivit", "societal isolat", "social isolat", "economic isolat", "financial isolat","political isolat"],
                             "wordlist_no": []
                         }
                     ]
                 },
                 {
                     "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
+                    "logic_rule": "([termlist10_2b] & ([termlist10_2c] | [termlist10_2d]))",
+                    "sentence_split": true,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_2b",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["accessibility", "accessible", "access to"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_2c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["economic", "financ", "labor", "labour", "political", "legislat", "decision-making", "decision making", "societal", "social", "socio-economic", "socioeconomic",
+                            "poverty", "the poor", "the poorest", "rural poor", "urban poor", "working poor", "destitute", "homeless",  "the vulnerable", "vulnerable group", 
+                            "vulnerable communit", "marginalised group", "marginalized group", "marginalised communit", "marginalized communit", "disadvantaged group", "disadvantaged communit", 
+                            "disabled", "disabilities", "disability", "living with HIV", "living with AIDS", "ethnic minorit", "minority group", "refugee", "migrant", "immigrant", "asylum", "indigenous group", 
+                            "poor household", "poor people", "poor communit", "poor neighborhood", "poor neighbourhood", "poorest household", "poorest people", "poorest communit", "poorest neighborhood", "poorest neighbourhood", 
+                            "poorer household", "poorer people", "poorer communit", "poorer neighborhood", "poorer neighbourhood", "low income household", "low income people", "low income communit", "low income neighborhood",
+                            "low income neighbourhood", "lower income household", "lower income people", "lower income communit", "lower income neighborhood", "lower income neighbourhood","poor children", "poorest children", 
+                            "poorer children", "low income children", "vulnerable person", "vulnerable people", "vulnerable adult", "vulnerable woman", "vulnerable women", "vulnerable population", "marginalised person",
+                            "marginalised people", "marginalised adult", "marginalised woman", "marginalised women", "marginalised population", "marginalized person", "marginalized people", "marginalized adult", "marginalized woman",
+                            "marginalized women", "marginalized population", "disadvantaged person", "disadvantaged people", "disadvantaged adult", "disadvantaged woman", "disadvantaged women", "discriminated person", 
+                            "discriminated people", "discriminated adult", "discriminated woman", "discriminated women", "displaced person", "displaced people", "displaced adult", "displaced woman", "displaced women", "displaced population", 
+                            "trans person", "trans people", "trans adult", "trans woman", "trans women","transgender", "intersex person", "intersex people", "intersex adult", "intersex woman", "intersex women", "older person", "older people", 
+                            "older adult", "older woman", "older women", "old person", "old people", "old adult", "old woman", "old women", "elderly person", "elderly people", "elderly adult", "elderly woman", "elderly women", "retired person", 
+                            "retired people", "retired woman", "retired women", "indigenous people", "indigenous population"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_2d",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["vulnerable men", "marginalised men", "marginalized men", "disadvantaged men", "discriminated men", "displaced men", "trans men",  "intersex men", "older men", "old men", "elderly men", "retired men", 
+                            "vulnerable man", "marginalised man", "marginalized man", "disadvantaged man", "discriminated man", "displaced man", 
+                            "trans man",  "intersex man", "older man", "old man", "elderly man", "retired man"],
                             "wordlist_no": []
                         }
                     ]
@@ -79,30 +129,63 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "((([termlist10_3a] | [termlist10_3b]) & ([termlist10_3c] | [termlist10_3d] )) | ([termlist10_3e]))",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_3a",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en":["equalit", "inclusi", "accessib", "discriminat", "inequalit", "unequal", "harass",  
+                            "inaccesib", "exclusion", "stereotyp", "prejud", "barrier", "obstacle", "bigot", "marginalis", "marginaliz", "oppress", "exploit", "disenfranchi"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_3b",
+                            "formatting_rule": "no_trunc",
+                            "na": false,                            
+                            "case": false,
+                            "wordlist_en": ["equal", "equally", "stigma", "stigmas", "stigmatised", "stigmatized", "stigmatisation", "stigmatization", "stigmatising", "stigmatizing", "bias", "biassed", "biased", "biases", "access to"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_3c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,                            
+                            "case": false,
+                            "wordlist_en": ["poverty", "the poor", "rural poor", "urban poor", "working poor", "destitute", "homeless",  "the vulnerable", "vulnerable group", 
+                            "vulnerable communit", "marginalised group", "marginalized group", "marginalised communit", "marginalized communit", "disadvantaged group", "disadvantaged communit", 
+                            "disabled", "disabilities", "disability", "living with HIV", "living with AIDS", "ethnic minorit", "minority group", "refugee", "migrant", "immigrant", "asylum", "indigenous group", 
+                            "poor household", "poor people", "poor communit", "poor neighborhood", "poor neighbourhood", "poorest household", "poorest people", "poorest communit", "poorest neighborhood", "poorest neighbourhood", 
+                            "poorer household", "poorer people", "poorer communit", "poorer neighborhood", "poorer neighbourhood", "low income household", "low income people", "low income communit", "low income neighborhood", 
+                            "low income neighbourhood", "lower income household", "lower income people", "lower income communit", "lower income neighborhood", "lower income neighbourhood", "poor children", "poorest children", 
+                            "poorer children", "low income children", "vulnerable person", "vulnerable people", "vulnerable adult", "vulnerable woman", "vulnerable women", "vulnerable population", "marginalised person",
+                            "marginalised people", "marginalised adult", "marginalised woman", "marginalised women", "marginalised population", "marginalized person", "marginalized people", "marginalized adult", "marginalized woman",
+                            "marginalized women", "marginalized population", "disadvantaged person", "disadvantaged people", "disadvantaged adult", "disadvantaged woman", "disadvantaged women", "discriminated person", 
+                            "discriminated people", "discriminated adult", "discriminated woman", "discriminated women", "displaced person", "displaced people", "displaced adult", "displaced woman", "displaced women", "displaced population", 
+                            "trans person", "trans people", "trans adult", "trans woman", "trans women","transgender", "intersex person", "intersex people", "intersex adult", "intersex woman", "intersex women", "older person", "older people", 
+                            "older adult", "older woman", "older women", "old person", "old people", "old adult", "old woman", "old women", "elderly person", "elderly people", "elderly adult", "elderly woman", "elderly women", "retired person", 
+                            "retired people", "retired woman", "retired women", "indigenous people", "indigenous population"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_3d",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["vulnerable men", "marginalised men", "marginalized men", "disadvantaged men", "discriminated men", "displaced men", "trans men", "intersex men", "older men", "old men", "elderly men", "retired men", 
+                            "vulnerable man", "marginalised man", "marginalized man", "disadvantaged man", "discriminated man", "displaced man", 
+                            "trans man",  "intersex man", "older man", "old man", "elderly man", "retired man"],
+                            "wordlist_no": []
+                        },                   
+                        {
+                            "termlist_name": "termlist10_3e",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["racis", "sexis", "xenophob", "homophob", "transphob", "ageism", "agism", "hate speech", "religious discrimination", "ableis", "misogyny",
+                            "egalitar", "anti discriminat", "antidiscriminat", "non-discriminat"],
                             "wordlist_no": []
                         }
                     ]
@@ -114,30 +197,88 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "((([termlist10_4a] | [termlist10_4b]) & ([termlist10_3a] | [termlist10_3b]) & ([termlist10_3c] | [termlist10_3d])) | (([termlist10_4a] | [termlist10_4b]) & ([termlist10_4c] )) & not [termlist10_4d])",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_4a",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["regulat", "legal", "legislat", "agreement", "framework",
+                            "instrument", "governance", "practice", "action", "procedur", "principle", "initiative", "protocol"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_4b",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["law", "laws", "rule", "rules", "policy", "policies", "treaty", "treaties", "strategy", "strategies"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_3a",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en":["equal", "inclusi", "accessib", "discriminat", "inequalit", "unequal", "harass",  
+                            "inaccesib" , "exclusion", "stereotyp", "prejud", "barrier", "obstacle", "bigot", "marginalis", "marginaliz", "oppress", "exploit", "disenfranchi"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_3b",
+                            "formatting_rule": "no_trunc",
+                            "na": false,                            
+                            "case": false,
+                            "wordlist_en": ["stigma", "stigmas", "stigmatised", "stigmatized", "stigmatisation", "stigmatization", "stigmatising", "stigmatizing", "bias", "biassed", "biased", "biases", "access to"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_3c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,                            
+                            "case": false,
+                            "wordlist_en": ["poverty", "the poor", "rural poor", "urban poor", "working poor", "destitute", "homeless",  "the vulnerable", "vulnerable group", 
+                            "vulnerable communit", "marginalised group", "marginalized group", "marginalised communit", "marginalized communit", "disadvantaged group", "disadvantaged communit", 
+                            "disabled", "disabilities", "disability", "living with HIV", "living with AIDS", "ethnic minorit", "minority group", "refugee", "migrant", "immigrant", "asylum", "indigenous group", 
+                            "poor household", "poor people", "poor communit", "poor neighborhood", "poor neighbourhood", "poorest household", "poorest people", "poorest communit", "poorest neighborhood", "poorest neighbourhood", 
+                            "poorer household", "poorer people", "poorer communit", "poorer neighborhood", "poorer neighbourhood", "low income household", "low income people", "low income communit", "low income neighborhood", 
+                            "low income neighbourhood", "lower income household", "lower income people", "lower income communit", "lower income neighborhood", "lower income neighbourhood", "poor children", "poorest children", 
+                            "poorer children", "low income children", "vulnerable person", "vulnerable people", "vulnerable adult", "vulnerable woman", "vulnerable women", "vulnerable population", "marginalised person",
+                            "marginalised people", "marginalised adult", "marginalised woman", "marginalised women", "marginalised population", "marginalized person", "marginalized people", "marginalized adult", "marginalized woman",
+                            "marginalized women", "marginalized population", "disadvantaged person", "disadvantaged people", "disadvantaged adult", "disadvantaged woman", "disadvantaged women", "discriminated person", 
+                            "discriminated people", "discriminated adult", "discriminated woman", "discriminated women", "displaced person", "displaced people", "displaced adult", "displaced woman", "displaced women", "displaced population", 
+                            "trans person", "trans people", "trans adult", "trans woman", "trans women","transgender", "intersex person", "intersex people", "intersex adult", "intersex woman", "intersex women", "older person", "older people", 
+                            "older adult", "older woman", "older women", "old person", "old people", "old adult", "old woman", "old women", "elderly person", "elderly people", "elderly adult", "elderly woman", "elderly women", "retired person", 
+                            "retired people", "retired woman", "retired women", "indigenous people", "indigenous population"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_3d",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["vulnerable men", "marginalised men", "marginalized men", "disadvantaged men", "discriminated men", "displaced men", "trans men",  "intersex men", "older men", "old men", "elderly men", "retired men", 
+                            "vulnerable man", "marginalised man", "marginalized man", "disadvantaged man", "discriminated man", "displaced man", 
+                            "trans man",  "intersex man", "older man", "old man", "elderly man", "retired man"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_4c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["racis", "sexis", "xenophob", "homophob", "transphob", "ageism", "agism", "hate speech", "religious discrimination", "ableis", "misogyny",
+                            "egalitar", "anti discriminat", "antidiscriminat", "non-discriminat"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_4d",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["pyrolysis"],
                             "wordlist_no": []
                         }
                     ]
@@ -149,30 +290,85 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "(([termlist10_5a] | [termlist10_5b]) & ([termlist10_5c]))",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_5a",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["control", "regulat", "legislat", "govern", "governance", "monitor","surveillanc", "secure", 
+                            "securing",  "examin", "evaluat", "reform" , "supervise", "supervising", "validat", "mandat", "oversight", "ensurance", "financial soundness indicator"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_5b",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["manage", "managing", "report", "reporting", "assess", "assessing"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_5c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["global economic institution", "global economic system", "global financial institution", "global financial market", "global financial system", 
+                            "global money market", "global capital market", "global asset market", "global trade system", "global trading market",  "international economic institution", 
+                            "international economic market", "international economic system", "international financial institution", "international financial market", "international monetary system", 
+                            "international money market", "international capital market",  "international asset market", "international trade organization", "international trade organisation", "international trade market", 
+                            "international trading system", "supranational financial institution", "supranational financial organization", "supranational financial organisation", "transnational monetary system", "transatlantic capital market"],
                             "wordlist_no": []
                         }
+
                     ]
                 },
                 {
                     "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
+                    "logic_rule": "(([termlist10_5a] | [termlist10_5b]) & [termlist10_5d] & [termlist10_5e] & [termlist10_5f])",
+                    "sentence_split": true,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_5a",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["control", "regulat", "legislat", "govern", "governance", "monitor","surveillanc", "secure", 
+                            "securing",  "examin", "evaluat", "reform" , "supervise", "supervising", "validat", "mandat", "oversight", "ensurance", "financial soundness indicator"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_5b",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["manage", "managing", "report", "reporting", "assess", "assessing"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_5d",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["global", "globally", "international", "internationally", "supranational", "transnational", "transatlantic"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_5e",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["economic", "financial", "monetar", "money", "capital", "asset", "trade", "trading"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_5f",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["institution", "market", "bank", "central bank", "depositor", "repositor", "system", "organisation", "organization"],
                             "wordlist_no": []
                         }
                     ]
@@ -184,30 +380,87 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "([termlist10_6a] & ([termlist10_5c] | [termlist10_6c] | [termlist10_6d]) & ([LMIC_termlist_trunc] | [LMIC_termlist_no_trunc] | [LMIC_termlist_case_true]))",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_6a",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["representation", "representatives", "representative", "voice", "voices","vote", "votes", "voting", "decision-making", "decision making", "participate", "participation", "participating"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_5c",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["global economic institution", "global economic system", "global financial institution", "global financial market", "global financial system", 
+                            "global money market", "global capital market", "global asset market", "global trade system", "global trading market",  "international economic institution", 
+                            "international economic market", "international economic system", "international financial institution", "international financial market", "international monetary system", 
+                            "international money market", "international capital market",  "international asset market", "international trade organization", "international trade organisation", "international trade market", 
+                            "international trading system", "supranational financial institution", "supranational financial organization", "supranational financial organisation", "transnational monetary system", "transatlantic capital market"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_6c",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["world trade organization", "international monetary fund", "world bank"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_6d",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["WTO", "IMF"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_trunc",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": [  "least developed countr", "least developed nation", "developing countr", "developing nation", "developing states", "island developing state", "developing world", 
+                            "less developed countr", "less developed nation", "under developed countr", "under developed nation", "underdeveloped countr", "underdeveloped nation",
+                            "underserved countr", "underserved nation", "deprived countr", "deprived nation", "middle income countr", "middle income nation", "middle-income countr", "middle-income nation", 
+                            "low income countr", "low income nation", "lower income countr", "lower income nation", "low-income countr", "low-income nation", "lower-income countr", "lower-income nation", 
+                            "poor countr", "poor nation", "poorer countr", "poorer nation", "third world", "global south", "lami countr", "transitional countr", "emerging economies", "emerging nation", 
+                            "Angola", "Benin", "Burkina Faso", "Burkina fasso", "burkinese", "burkinabe", "Burundi", "Central African Republic", "central african", "Comoros", "comoro islands", "iles comores", 
+                            "Congo", "Djibouti", "Eritre", "Ethiopia", "Gambia", "Guinea", "Lesoth", "Liberia", "Madagas", "Malawi", "Mauritan", "Mozambi", "Niger", "Rwanda", "Sao Tome", "Senegal", "Sierra Leone", 
+                            "Somalia", "Sudan", "Togo", "tongan", "Uganda", "Tanzania", "Zambia", "Cambodia", "Kiribati", "Lao People", "Laos", "myanma", "Solomon islands", "Timor Leste", "timorese", "Tuvalu", "Vanuatu", 
+                            "afghan", "Bangladesh", "Bhutan", "Nepal", "Yemen", "Antigua", "Barbuda", "Bahamas", "bahamian", "Bahrain", "Barbados", "barbadian", "Belize", "Cabo Verde", "Cape Verde", "Cuba", "Dominica", 
+                            "Micronesia", "Fiji", "Grenada", "Guyana", "Haiti", "Jamaica", "Maldiv", "Marshall Islands", "Mauriti", "Nauru", "Palau", "Saint Kitts", "st kitts", "Saint Lucia", "St Lucia", "Vincent and the Grenadines", 
+                            "the Grenadines", "Samoa", "Sao Tome", "Seychell", "Singapore", "Surinam", "Tonga", "Trinidad", "Tobago", "Anguilla", "Aruba", "Bermuda", "Cayman Islands", "Northern Mariana", "Cook Islands", "Curacao", 
+                            "French Polynesia", "Guadeloupe", "Guam", "Martinique", "Montserrat", "New Caledonia", "Niue", "Puerto Ric", "Sint Maarten", "Turks and Caicos", "Turks & Caicos", "Virgin Islands",  "Afghan", "Armenia", 
+                            "Azerbaijan", "Bhutan", "Bolivia", "Botswana", "Burkina Faso", "Burundi", "Chad", "Eswatini", "eswantian", "Kazakhstan", "Kyrgyzstan", "kirghiz", "Mongol", "Nepal", "North Macedonia", "Republic of Macedonia", 
+                            "Paraguay", "Moldov", "Rwand", "Swazi", "Tajikistan", "tadjikistan", "Turkmenistan", "Uganda", "Uzbekistan", "Zambia", "Zimbabwe", "Albania", "Algeria", "Argentin", "Bahrain", "Belarus", "Byelarus", "Belorussia", 
+                            "Hondura", "dahomey", "Bosnia", "Herzegovina", "Botswan", "Bechuanaland", "Brazil", "Brasil", "Bulgaria", "Upper Volta", "Kampuchea", "Khmer Republic", "Cameroon", "Cameroun", "Ubangi Shari", "Chile", 
+                            "China", "Chinese", "Colombia", "Costa Rica", "Cote d Ivoire", "Vote d Ivoire", "Ivory Coast", "Croatia", "Cyprus", "cypriot", "Czech", "Ecuador", "Egypt", "United Arab Republic", "El Salvador", "Estonia", 
+                            "Gabon", "Ghana", "Gibralta", "Greece", "greek", "Hondura", "Hungary", "hungarian", "India", "Indonesia", "Iran", "Iraq", "Isle of Man", "Jordan", "Kenya", "Korea", "Kosovo", "kosovan", "Latvia", "Lebanon", 
+                            "lebanese", "Libya", "Lithuania", "Macau", "Macao", "macanese", "malagasy", "Malaysia", "Malay Federation", "Malaya Federation", "Malta", "maltese", "Mexico", "mexican", "Montenegr","Morocco", "moroccan", 
+                            "Namibia", "Netherlands Antilles", "Nicaragua",  "Oman", "Muscat", "Pakistan", "Panama", "Peru", "Philippine", "Philipine", "Phillipine", "Phillippine", "filipino", "filipina", "Poland", "polish", "Portugal", 
+                            "portugese", "Romania", "Russia", "Polynesia", "Saudi Arabia", "Serbia", "Slovakia", "Slovak Republic", "Slovenia", "Melanesia", "South Africa", "Sri Lanka", "Dutch Guiana", "netherlands guiana",  "syria", "thai", 
+                            "tunisia", "ukrain", "uruguay", "venezuela", "vietnam", "west bank", "gaza", "palestin", "Yugoslavia", "Turkey", "turkish", "Georgia"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_no_trunc",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["Mali", "malian", "malians"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_case_true",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["LMIC", "LMICs", "LAMI ", "SIDS"],
                             "wordlist_no": []
                         }
                     ]
@@ -219,30 +472,49 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "(([termlist10_7a] | [termlist10_7b]) & ([termlist10_7c] | [termlist10_7d]) & [termlist10_7e])",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_7a",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["protect", "reliab", "dignif", "hazard", "danger", "unprotect", "unreliab", "vulnerab", "disappear"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_7b",
+                            "formatting_rule": "no_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["secure", "security", "stability", "stable", "safe", "regular", "responsible", "orderly", "planned", "well-managed", "well managed", "well-planned", "well planned", "managed",
+                            "risk", "risks", "insecure", "insecurity", "dead", "die", "dies", "death", "unstability", "unstable", "trafficking", "barrier", "barriers","obstacle", "obstacles"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_7c",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["migrat", "mobili", "moving", "movement", "travel", "international", "internal", "intra state", "within-country", "within country", "cross-border", "cross border"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_7d",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["move"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_7e",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["immigrant", "emigrant", "alien", "migrant", "settler", "asylum seeker", "refugee", "displaced", 
+                            "expat", "transferee", "guest worker", "seasonal worker", "stateless people", "stateless person"],
                             "wordlist_no": []
                         }
                     ]
@@ -254,30 +526,61 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "([termlist10_zero_tariff] & ([LMIC_termlist_trunc] | [LMIC_termlist_no_trunc] | [LMIC_termlist_case_true]))",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_zero_tariff",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["special and differential treatment", "preferential treatment", "zero-tariff", "zero tariff", "0% tariff", "0 per cent tariff", "0 percent tariff", "zero % tariff", 
+                            "zero per cent tariff", "zero percent tariff", "duty-free treatment", "duty free treatment", "free of duty", "special and differential treatment", "preferential treatment", "zero-tariff",
+                            "zero tariff", "0% tariff", "0 per cent tariff", "0 percent tariff", "zero % tariff", "zero per cent tariff", "zero percent tariff", "duty-free treatment", "duty free treatment", "free of duty"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "LMIC_termlist_trunc",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": [  "least developed countr", "least developed nation", "developing countr", "developing nation", "developing states", "island developing state", "developing world", 
+                            "less developed countr", "less developed nation", "under developed countr", "under developed nation", "underdeveloped countr", "underdeveloped nation",
+                            "underserved countr", "underserved nation", "deprived countr", "deprived nation", "middle income countr", "middle income nation", "middle-income countr", "middle-income nation", 
+                            "low income countr", "low income nation", "lower income countr", "lower income nation", "low-income countr", "low-income nation", "lower-income countr", "lower-income nation", 
+                            "poor countr", "poor nation", "poorer countr", "poorer nation", "third world", "global south", "lami countr", "transitional countr", "emerging economies", "emerging nation", 
+                            "Angola", "Benin", "Burkina Faso", "Burkina fasso", "burkinese", "burkinabe", "Burundi", "Central African Republic", "central african", "Comoros", "comoro islands", "iles comores", 
+                            "Congo", "Djibouti", "Eritre", "Ethiopia", "Gambia", "Guinea", "Lesoth", "Liberia", "Madagas", "Malawi", "Mauritan", "Mozambi", "Niger", "Rwanda", "Sao Tome", "Senegal", "Sierra Leone", 
+                            "Somalia", "Sudan", "Togo", "tongan", "Uganda", "Tanzania", "Zambia", "Cambodia", "Kiribati", "Lao People", "Laos", "myanma", "Solomon islands", "Timor Leste", "timorese", "Tuvalu", "Vanuatu", 
+                            "afghan", "Bangladesh", "Bhutan", "Nepal", "Yemen", "Antigua", "Barbuda", "Bahamas", "bahamian", "Bahrain", "Barbados", "barbadian", "Belize", "Cabo Verde", "Cape Verde", "Cuba", "Dominica", 
+                            "Micronesia", "Fiji", "Grenada", "Guyana", "Haiti", "Jamaica", "Maldiv", "Marshall Islands", "Mauriti", "Nauru", "Palau", "Saint Kitts", "st kitts", "Saint Lucia", "St Lucia", "Vincent and the Grenadines", 
+                            "the Grenadines", "Samoa", "Sao Tome", "Seychell", "Singapore", "Surinam", "Tonga", "Trinidad", "Tobago", "Anguilla", "Aruba", "Bermuda", "Cayman Islands", "Northern Mariana", "Cook Islands", "Curacao", 
+                            "French Polynesia", "Guadeloupe", "Guam", "Martinique", "Montserrat", "New Caledonia", "Niue", "Puerto Ric", "Sint Maarten", "Turks and Caicos", "Turks & Caicos", "Virgin Islands",  "Afghan", "Armenia", 
+                            "Azerbaijan", "Bhutan", "Bolivia", "Botswana", "Burkina Faso", "Burundi", "Chad", "Eswatini", "eswantian", "Kazakhstan", "Kyrgyzstan", "kirghiz", "Mongol", "Nepal", "North Macedonia", "Republic of Macedonia", 
+                            "Paraguay", "Moldov", "Rwand", "Swazi", "Tajikistan", "tadjikistan", "Turkmenistan", "Uganda", "Uzbekistan", "Zambia", "Zimbabwe", "Albania", "Algeria", "Argentin", "Bahrain", "Belarus", "Byelarus", "Belorussia", 
+                            "Hondura", "dahomey", "Bosnia", "Herzegovina", "Botswan", "Bechuanaland", "Brazil", "Brasil", "Bulgaria", "Upper Volta", "Kampuchea", "Khmer Republic", "Cameroon", "Cameroun", "Ubangi Shari", "Chile", 
+                            "China", "Chinese", "Colombia", "Costa Rica", "Cote d Ivoire", "Vote d Ivoire", "Ivory Coast", "Croatia", "Cyprus", "cypriot", "Czech", "Ecuador", "Egypt", "United Arab Republic", "El Salvador", "Estonia", 
+                            "Gabon", "Ghana", "Gibralta", "Greece", "greek", "Hondura", "Hungary", "hungarian", "India", "Indonesia", "Iran", "Iraq", "Isle of Man", "Jordan", "Kenya", "Korea", "Kosovo", "kosovan", "Latvia", "Lebanon", 
+                            "lebanese", "Libya", "Lithuania", "Macau", "Macao", "macanese", "malagasy", "Malaysia", "Malay Federation", "Malaya Federation", "Malta", "maltese", "Mexico", "mexican", "Montenegr","Morocco", "moroccan", 
+                            "Namibia", "Netherlands Antilles", "Nicaragua",  "Oman", "Muscat", "Pakistan", "Panama", "Peru", "Philippine", "Philipine", "Phillipine", "Phillippine", "filipino", "filipina", "Poland", "polish", "Portugal", 
+                            "portugese", "Romania", "Russia", "Polynesia", "Saudi Arabia", "Serbia", "Slovakia", "Slovak Republic", "Slovenia", "Melanesia", "South Africa", "Sri Lanka", "Dutch Guiana", "netherlands guiana",  "syria", "thai", 
+                            "tunisia", "ukrain", "uruguay", "venezuela", "vietnam", "west bank", "gaza", "palestin", "Yugoslavia", "Turkey", "turkish", "Georgia"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_no_trunc",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["Mali", "malian", "malians"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_case_true",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["LMIC", "LMICs", "LAMI ", "SIDS"],
                             "wordlist_no": []
                         }
                     ]
@@ -289,90 +592,264 @@
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
-                    "sentence_split": false,
+                    "logic_rule": "(([termlist10_fund] | [termlist10_ODA]) & ([termlist10_ba] | [termlist10_bb]) & ([termlist10_bc] | [termlist10_bd]) & ([LMIC_termlist_trunc] | [LMIC_termlist_no_trunc] | [LMIC_termlist_case_true]))",
+                    "sentence_split": true,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_fund",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,                            
+                            "wordlist_en": ["development assist", "development spending", "development aid", "foreign aid", "international aid", "humanitar aid", "cross-national aid", "co-operation fund", "cooperation fund",
+                            "foreign invest", "international invest", "development invest", "foreign financ", "international financ", "foreign fund", "international fund", "development fund", "foreign support", "international support",
+                            "foreign assist", "international assist", "foreign subsid", "international subsid", "development support", "development subsid", "humanitarian assist", "humanitarian aid", "humanitarian fund", "humanitarian invest",
+                            "cross-national assist", "cross-national aid", "cross-national fund", "cross-national invest"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_ODA",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["ODA"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_ba",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["target", "focus", "allocat", "channel"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_bb",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["direct", "directing", "aim", "aiming", "aimed" , "point", "points", "pointed", "pointing", "orient", "orientate", "orients", "orientates"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_bc",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["efficient", "effectiv", "optimal", "optimi"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_bd",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["better", "need", "needs", "needed"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_trunc",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["least developed countr", "least developed nation", "developing countr", "developing nation", "developing states", "island developing state", "developing world", 
+                            "less developed countr", "less developed nation", "under developed countr", "under developed nation", "underdeveloped countr", "underdeveloped nation",
+                            "underserved countr", "underserved nation", "deprived countr", "deprived nation", "middle income countr", "middle income nation", "middle-income countr", "middle-income nation", 
+                            "low income countr", "low income nation", "lower income countr", "lower income nation", "low-income countr", "low-income nation", "lower-income countr", "lower-income nation", 
+                            "poor countr", "poor nation", "poorer countr", "poorer nation", "third world", "global south", "lami countr", "transitional countr", "emerging economies", "emerging nation", 
+                            "Angola", "Benin", "Burkina Faso", "Burkina fasso", "burkinese", "burkinabe", "Burundi", "Central African Republic", "central african", "Comoros", "comoro islands", "iles comores", 
+                            "Congo", "Djibouti", "Eritre", "Ethiopia", "Gambia", "Guinea", "Lesoth", "Liberia", "Madagas", "Malawi", "Mauritan", "Mozambi", "Niger", "Rwanda", "Sao Tome", "Senegal", "Sierra Leone", 
+                            "Somalia", "Sudan", "Togo", "tongan", "Uganda", "Tanzania", "Zambia", "Cambodia", "Kiribati", "Lao People", "Laos", "myanma", "Solomon islands", "Timor Leste", "timorese", "Tuvalu", "Vanuatu", 
+                            "afghan", "Bangladesh", "Bhutan", "Nepal", "Yemen", "Antigua", "Barbuda", "Bahamas", "bahamian", "Bahrain", "Barbados", "barbadian", "Belize", "Cabo Verde", "Cape Verde", "Cuba", "Dominica", 
+                            "Micronesia", "Fiji", "Grenada", "Guyana", "Haiti", "Jamaica", "Maldiv", "Marshall Islands", "Mauriti", "Nauru", "Palau", "Saint Kitts", "st kitts", "Saint Lucia", "St Lucia", "Vincent and the Grenadines", 
+                            "the Grenadines", "Samoa", "Sao Tome", "Seychell", "Singapore", "Surinam", "Tonga", "Trinidad", "Tobago", "Anguilla", "Aruba", "Bermuda", "Cayman Islands", "Northern Mariana", "Cook Islands", "Curacao", 
+                            "French Polynesia", "Guadeloupe", "Guam", "Martinique", "Montserrat", "New Caledonia", "Niue", "Puerto Ric", "Sint Maarten", "Turks and Caicos", "Turks & Caicos", "Virgin Islands",  "Afghan", "Armenia", 
+                            "Azerbaijan", "Bhutan", "Bolivia", "Botswana", "Burkina Faso", "Burundi", "Chad", "Eswatini", "eswantian", "Kazakhstan", "Kyrgyzstan", "kirghiz", "Mongol", "Nepal", "North Macedonia", "Republic of Macedonia", 
+                            "Paraguay", "Moldov", "Rwand", "Swazi", "Tajikistan", "tadjikistan", "Turkmenistan", "Uganda", "Uzbekistan", "Zambia", "Zimbabwe", "Albania", "Algeria", "Argentin", "Bahrain", "Belarus", "Byelarus", "Belorussia", 
+                            "Hondura", "dahomey", "Bosnia", "Herzegovina", "Botswan", "Bechuanaland", "Brazil", "Brasil", "Bulgaria", "Upper Volta", "Kampuchea", "Khmer Republic", "Cameroon", "Cameroun", "Ubangi Shari", "Chile", 
+                            "China", "Chinese", "Colombia", "Costa Rica", "Cote d Ivoire", "Vote d Ivoire", "Ivory Coast", "Croatia", "Cyprus", "cypriot", "Czech", "Ecuador", "Egypt", "United Arab Republic", "El Salvador", "Estonia", 
+                            "Gabon", "Ghana", "Gibralta", "Greece", "greek", "Hondura", "Hungary", "hungarian", "India", "Indonesia", "Iran", "Iraq", "Isle of Man", "Jordan", "Kenya", "Korea", "Kosovo", "kosovan", "Latvia", "Lebanon", 
+                            "lebanese", "Libya", "Lithuania", "Macau", "Macao", "macanese", "malagasy", "Malaysia", "Malay Federation", "Malaya Federation", "Malta", "maltese", "Mexico", "mexican", "Montenegr","Morocco", "moroccan", 
+                            "Namibia", "Netherlands Antilles", "Nicaragua",  "Oman", "Muscat", "Pakistan", "Panama", "Peru", "Philippine", "Philipine", "Phillipine", "Phillippine", "filipino", "filipina", "Poland", "polish", "Portugal", 
+                            "portugese", "Romania", "Russia", "Polynesia", "Saudi Arabia", "Serbia", "Slovakia", "Slovak Republic", "Slovenia", "Melanesia", "South Africa", "Sri Lanka", "Dutch Guiana", "netherlands guiana",  "syria", "thai", 
+                            "tunisia", "ukrain", "uruguay", "venezuela", "vietnam", "west bank", "gaza", "palestin", "Yugoslavia", "Turkey", "turkish", "Georgia"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_no_trunc",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["Mali", "malian", "malians"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_case_true",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["LMIC", "LMICs", "LAMI ", "SIDS"],
                             "wordlist_no": []
                         }
                     ]
                 },
                 {
                     "number": 2,
-                    "logic_rule": "()",
+                    "logic_rule": "(([termlist10_fund] | [termlist10_ODA]) & ([termlist10_be]) & ([LMIC_termlist_trunc] | [LMIC_termlist_no_trunc] | [LMIC_termlist_case_true]) & not ([termlist10_bf]))",
                     "sentence_split": false,
                     "termlists": [
+                       {
+                            "termlist_name": "termlist10_fund",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,                            
+                            "wordlist_en": ["development assist", "development spending", "development aid", "foreign aid", "international aid", "humanitar aid", "cross-national aid", "co-operation fund", "cooperation fund",
+                            "foreign invest", "international invest", "development invest", "foreign financ", "international financ", "foreign fund", "international fund", "development fund", "foreign support", "international support",
+                            "foreign assist", "international assist", "foreign subsid", "international subsid", "development support", "development subsid", "humanitarian assist", "humanitarian aid", "humanitarian fund", "humanitarian invest",
+                            "cross-national assist", "cross-national aid", "cross-national fund", "cross-national invest"],
+                            "wordlist_no": []
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_ODA",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["ODA"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_trunc",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["least developed countr", "least developed nation", "developing countr", "developing nation", "developing states", "island developing state", "developing world", 
+                            "less developed countr", "less developed nation", "under developed countr", "under developed nation", "underdeveloped countr", "underdeveloped nation",
+                            "underserved countr", "underserved nation", "deprived countr", "deprived nation", "middle income countr", "middle income nation", "middle-income countr", "middle-income nation", 
+                            "low income countr", "low income nation", "lower income countr", "lower income nation", "low-income countr", "low-income nation", "lower-income countr", "lower-income nation", 
+                            "poor countr", "poor nation", "poorer countr", "poorer nation", "third world", "global south", "lami countr", "transitional countr", "emerging economies", "emerging nation", 
+                            "Angola", "Benin", "Burkina Faso", "Burkina fasso", "burkinese", "burkinabe", "Burundi", "Central African Republic", "central african", "Comoros", "comoro islands", "iles comores", 
+                            "Congo", "Djibouti", "Eritre", "Ethiopia", "Gambia", "Guinea", "Lesoth", "Liberia", "Madagas", "Malawi", "Mauritan", "Mozambi", "Niger", "Rwanda", "Sao Tome", "Senegal", "Sierra Leone", 
+                            "Somalia", "Sudan", "Togo", "tongan", "Uganda", "Tanzania", "Zambia", "Cambodia", "Kiribati", "Lao People", "Laos", "myanma", "Solomon islands", "Timor Leste", "timorese", "Tuvalu", "Vanuatu", 
+                            "afghan", "Bangladesh", "Bhutan", "Nepal", "Yemen", "Antigua", "Barbuda", "Bahamas", "bahamian", "Bahrain", "Barbados", "barbadian", "Belize", "Cabo Verde", "Cape Verde", "Cuba", "Dominica", 
+                            "Micronesia", "Fiji", "Grenada", "Guyana", "Haiti", "Jamaica", "Maldiv", "Marshall Islands", "Mauriti", "Nauru", "Palau", "Saint Kitts", "st kitts", "Saint Lucia", "St Lucia", "Vincent and the Grenadines", 
+                            "the Grenadines", "Samoa", "Sao Tome", "Seychell", "Singapore", "Surinam", "Tonga", "Trinidad", "Tobago", "Anguilla", "Aruba", "Bermuda", "Cayman Islands", "Northern Mariana", "Cook Islands", "Curacao", 
+                            "French Polynesia", "Guadeloupe", "Guam", "Martinique", "Montserrat", "New Caledonia", "Niue", "Puerto Ric", "Sint Maarten", "Turks and Caicos", "Turks & Caicos", "Virgin Islands",  "Afghan", "Armenia", 
+                            "Azerbaijan", "Bhutan", "Bolivia", "Botswana", "Burkina Faso", "Burundi", "Chad", "Eswatini", "eswantian", "Kazakhstan", "Kyrgyzstan", "kirghiz", "Mongol", "Nepal", "North Macedonia", "Republic of Macedonia", 
+                            "Paraguay", "Moldov", "Rwand", "Swazi", "Tajikistan", "tadjikistan", "Turkmenistan", "Uganda", "Uzbekistan", "Zambia", "Zimbabwe", "Albania", "Algeria", "Argentin", "Bahrain", "Belarus", "Byelarus", "Belorussia", 
+                            "Hondura", "dahomey", "Bosnia", "Herzegovina", "Botswan", "Bechuanaland", "Brazil", "Brasil", "Bulgaria", "Upper Volta", "Kampuchea", "Khmer Republic", "Cameroon", "Cameroun", "Ubangi Shari", "Chile", 
+                            "China", "Chinese", "Colombia", "Costa Rica", "Cote d Ivoire", "Vote d Ivoire", "Ivory Coast", "Croatia", "Cyprus", "cypriot", "Czech", "Ecuador", "Egypt", "United Arab Republic", "El Salvador", "Estonia", 
+                            "Gabon", "Ghana", "Gibralta", "Greece", "greek", "Hondura", "Hungary", "hungarian", "India", "Indonesia", "Iran", "Iraq", "Isle of Man", "Jordan", "Kenya", "Korea", "Kosovo", "kosovan", "Latvia", "Lebanon", 
+                            "lebanese", "Libya", "Lithuania", "Macau", "Macao", "macanese", "malagasy", "Malaysia", "Malay Federation", "Malaya Federation", "Malta", "maltese", "Mexico", "mexican", "Montenegr","Morocco", "moroccan", 
+                            "Namibia", "Netherlands Antilles", "Nicaragua",  "Oman", "Muscat", "Pakistan", "Panama", "Peru", "Philippine", "Philipine", "Phillipine", "Phillippine", "filipino", "filipina", "Poland", "polish", "Portugal", 
+                            "portugese", "Romania", "Russia", "Polynesia", "Saudi Arabia", "Serbia", "Slovakia", "Slovak Republic", "Slovenia", "Melanesia", "South Africa", "Sri Lanka", "Dutch Guiana", "netherlands guiana",  "syria", "thai", 
+                            "tunisia", "ukrain", "uruguay", "venezuela", "vietnam", "west bank", "gaza", "palestin", "Yugoslavia", "Turkey", "turkish", "Georgia"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_no_trunc",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["Mali", "malian", "malians"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "LMIC_termlist_case_true",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": true,
+                            "wordlist_en": ["LMIC", "LMICs", "LAMI ", "SIDS"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_be",
+                            "formatting_rule": "no_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["national plan", "national plans", "national planning", "national planned", "national program", "national programs", "national scheme", "national schemes", 
+                            "national project", "national projects", "national blueprint", "national blueprints", "national layout", "national layouts", "national design", "national designs", "national framework", 
+                            "national frameworks", "national initiative", "national initiatives", "national bid", "national bids", "national effort", "national efforts", "national venture", "national ventures", 
+                            "national undertaking", "national undertakings", "national enterprise", "national enterprises", "national niche", "national niches", "regional plan", "regional plans", "regional planning", 
+                            "regional planned", "regional program", "regional programs", "regional scheme", "regional schemes", "regional project", "regional projects", "regional blueprint", "regional blueprints", 
+                            "regional layout", "regional layouts", "regional design", "regional designs", "regional framework", "regional frameworks", "regional initiative", "regional initiatives", "regional bid", 
+                            "regional bids", "regional effort", "regional efforts", "regional venture", "regional ventures", "regional undertaking", "regional undertakings", "regional enterprise", "regional enterprises", 
+                            "regional niche", "regional niches", "local plan", "local plans", "local planning", "local planned", "local program", "local programs", "local scheme", "local schemes", "local project", 
+                            "local projects", "local blueprint", "local blueprints", "local layout", "local layouts", "local design", "local designs", "local framework", "local frameworks", "local initiative", "local initiatives", 
+                            "local bid", "local bids", "local effort", "local efforts", "local venture", "local ventures", "local undertaking", "local undertakings", "local enterprise", "local enterprises", "local niche", "local niches"],
+                            "wordlist_no": []
+                        },
+                        {
+                            "termlist_name": "termlist10_bf",
+                            "formatting_rule": "no_left_trunc",
+                            "na": false,
+                            "case": false,
+                            "wordlist_en": ["cross-national"],
                             "wordlist_no": []
                         }
                     ]
                 }
             ]
         },
-        {
+        {       
             "name": "c",
             "phrases": [
                 {
                     "number": 1,
-                    "logic_rule": "()",
+                    "logic_rule": "([termlista10_7e] & [termlist10_ca])",
                     "sentence_split": false,
                     "termlists": [
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlista10_7e",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
+                            "wordlist_en": ["immigrant", "emigrant", "alien", "migrant", "settler", "asylum seeker", "refugee", "displaced", 
+                            "expat", "transferee", "guest worker", "seasonal worker", "stateless people", "stateless person"],
                             "wordlist_no": []
-                        }
-                    ]
-                },
-                {
-                    "number": 2,
-                    "logic_rule": "()",
-                    "sentence_split": false,
-                    "termlists": [
+                        },
                         {
-                            "termlist_name": "",
-                            "formatting_rule": "",
+                            "termlist_name": "termlist10_ca",
+                            "formatting_rule": "no_left_trunc",
                             "na": false,
                             "case": false,
-                            "wordlist_en": [],
-                            "wordlist_no": []
-                        }
+                            "wordlist_en": ["remittance cost", "remittance charge", "remittance fee", "remittance expense", "remittance price", "money transfer cost", "money transfer charge", "money transfer fee", 
+                            "money transfer expense", "money transfer price", "money delivery cost", "money delivery charge", "money delivery fee", "money delivery expense", "money delivery price", "cash delivery cost", 
+                            "cash delivery charge", "cash delivery fee", "cash delivery expense", "cash delivery price", "assignment of money cost", "assignment of money charge", "assignment of money fee", 
+                            "assignment of money expense", "assignment of money price", "money order cost", "money order charge", "money order fee", "money order expense", "money order price", "money transmission cost", 
+                            "money transmission charge", "money transmission fee", "money transmission expense", "money transmission price"],
+                            "wordlist_no": []    
+                       }
                     ]
                 }
             ]
         }
     ],
-    "mentions": {
-        "logic_rule": "",
-        "termlists": [
+  "mentions": {
+        "logic_rule": "([termlist10_1] | ([termlist10_2] & [termlist10_3]))",
+        "sentence_split": true,
+        "termlists" :[
             {
-                "termlist_name": "",
-                "formatting_rule": "",
+                "termlist_name": "termlist10_1",
+                "formatting_rule": "no_right_trunc", 
                 "na": false,
                 "case": false,
-                "wordlist_en": [],
-                "wordlist_no": []
+                "wordlist_en": ["SDG 10", "SDGs 10", "SDG10", "sustainable development goal 10"],
+                "wordlist_no": ["SDG 10", "SDG10","bærekraftsmål 10", "berekraftsmål 10"]
             },
             {
-                "termlist_name": "",
-                "formatting_rule": "",
+                "termlist_name": "termlist10_2",
+                "formatting_rule": "no_left_trunc", 
                 "na": false,
                 "case": false,
-                "wordlist_en": [],
-                "wordlist_no": []
+                "wordlist_en": ["sustainable development goal"],
+                "wordlist_no": ["bærekraftsmål", "berekraftsmål"]
+            },
+            {
+                "termlist_name": "termlist10_3",
+                "formatting_rule": "no_trunc", 
+                "na": false,
+                "case": false,
+                "wordlist_en": ["goal 10"],
+                "wordlist_no": ["mål 10"]
             }
         ]
     }
