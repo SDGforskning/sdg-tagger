@@ -1447,8 +1447,8 @@
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["SDG 3", "SDGs 3", "SDG3", "sustainable development goal 3"],
-                "wordlist_no": ["bærekraftsmål 3", "berekraftsmål 3"]
+                "wordlist_en": ["SDG 3", "SDGs 3", "SDG3", "sustainable development goal 3", "SDG 03", "SDG03", "SDGs 03", "3rd SDG"],
+                "wordlist_no": ["SDG 3", "SDG3", "bærekraftsmål 3", "berekraftsmål 3", "SDG 03", "SDG03"]
             },
             {
                 "termlist_name": "termlist3_2",
@@ -1463,16 +1463,16 @@
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["goal 3"],
-                "wordlist_no": ["mål 3"]
+                "wordlist_en": ["goal 3", "goal 03"],
+                "wordlist_no": ["mål 3", "mål 03"]
             },
             {
                 "termlist_name": "termlist3_4",
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["sustainable development goal", "SDG", "goal 3"],
-                "wordlist_no": ["bærekraftsmål", "berekraftsmål", "mål 3"]
+                "wordlist_en": ["sustainable development goal", "SDG", "goal 3", "goal 03"],
+                "wordlist_no": ["bærekraftsmål", "berekraftsmål", "mål 3", "mål 03"]
             },
             {
                 "termlist_name": "termlist3_5",

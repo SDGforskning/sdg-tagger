@@ -540,8 +540,8 @@
                 "formatting_rule": "no_right_trunc", 
                 "na": false,
                 "case": false,
-                "wordlist_en": ["SDG 1", "SDGs 1", "SDG1", "sustainable development goal 1"],
-                "wordlist_no": ["SDG 1", "SDG1","bærekraftsmål 1", "berekraftsmål 1"]
+                "wordlist_en": ["SDG 1", "SDGs 1", "SDG1", "sustainable development goal 1", "SDG 01", "SDG01", "SDGs 01", "1st SDG"],
+                "wordlist_no": ["SDG 1", "SDG1","bærekraftsmål 1", "berekraftsmål 1", "SDG 01", "SDG01"]
             },
             {
                 "termlist_name": "termlist_sdg_b",
@@ -556,16 +556,16 @@
                 "formatting_rule": "no_right_trunc", 
                 "na": false,
                 "case": false,
-                "wordlist_en": ["goal 1"],
-                "wordlist_no": ["mål 1"]
+                "wordlist_en": ["goal 1", "goal 01"],
+                "wordlist_no": ["mål 1", "mål 01"]
             },
             {
                 "termlist_name": "termlist_sdg_d",
                 "formatting_rule": "no_right_trunc", 
                 "na": false,
                 "case": false,
-                "wordlist_en": ["sustainable development goal.*", "SDG", "goal 1"],
-                "wordlist_no": ["SDG", "bærekraftsmål", "berekraftsmål", "mål 1"]
+                "wordlist_en": ["sustainable development goal.*", "SDG", "goal 1", "goal 01"],
+                "wordlist_no": ["SDG", "bærekraftsmål", "berekraftsmål", "mål 1", "mål 01"]
             },
             {
                 "termlist_name": "termlist_sdg_e",

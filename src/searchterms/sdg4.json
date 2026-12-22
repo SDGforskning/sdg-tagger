@@ -1487,15 +1487,16 @@
         }
     ],
     "mentions": {
-        "logic_rule": "([termlist_sdg4_a] | ([termlist_sdg4_b] & [termlist_sdg4_c]) | ([termlist_sdg4_d] & [termlist_sdg4_e]) | ([termlist_sdg4_e] & [termlist_sdg4_f]) | [termlist_sdg4_g])",
+        "logic_rule": "([termlist_sdg4_a] | ([termlist_sdg4_b] & [termlist_sdg4_c]) | ([termlist_sdg4_d] & [termlist_sdg4_e]) | ([termlist_sdg4_e] & [termlist_sdg4_f]))",
+        "sentence_split": true,
         "termlists": [
             {
                 "termlist_name": "termlist_sdg4_a",
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["SDG 4", "SDGs 4", "SDG4", "sustainable development goal 4"],
-                "wordlist_no": ["bærekraftsmål 4", "berekraftsmål 4", "berekraftmål 4"]
+                "wordlist_en": ["SDG 4", "SDGs 4", "SDG4", "sustainable development goal 4", "SDG 04", "SDG04", "SDGs 04", "4th SDG"],
+                "wordlist_no": ["SDG 4", "SDG4", "bærekraftsmål 4", "berekraftsmål 4", "berekraftmål 4", "SDG04", "SDG 04"]
             },
             {
                 "termlist_name": "termlist_sdg4_b",
@@ -1510,8 +1511,8 @@
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["goal 4"],
-                "wordlist_no": ["mål 4"]
+                "wordlist_en": ["goal 4", "goal 04"],
+                "wordlist_no": ["mål 4", "mål 04"]
             },
             {
                 "termlist_name": "termlist_sdg4_d",
@@ -1526,28 +1527,20 @@
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["sustainable development goal", "SDG", "goal 4"],
-                "wordlist_no": ["bærekraftsmål", "berekraftsmål", "berekraftmål", "mål 4"]
+                "wordlist_en": ["sustainable development goal", "SDG", "goal 4", "goal 04"],
+                "wordlist_no": ["bærekraftsmål", "berekraftsmål", "berekraftmål", "mål 4", "mål 04"]
             },
             {
                 "termlist_name": "termlist_sdg4_f",
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["learning", "teaching", "teacher", "early childhood", "child development", 
+                "wordlist_en": ["quality education", "learning", "teaching", "teacher", "early childhood", "child development", 
                  "education for sustainable", "global citizenship education", "transdisciplinary education", 
                  "inclusive education", "formal education", "primary education", "secondary education", "tertiary education", 
                  "higher education", "right to education", "access to education",  "education for all",  "education sector"],
-                "wordlist_no": ["utdann", "opplæring", "skolegang", "skulegang", "tidleg barndom", "tidlig barndom", 
+                "wordlist_no": ["god utdann", "opplæring", "skolegang", "skulegang", "tidleg barndom", "tidlig barndom", 
                  "barns utvikling", "borns utvikling"]
-            },
-            {
-                "termlist_name": "termlist_sdg4_g",
-                "formatting_rule": "trunc",
-                "na": false,
-                "case": false,
-                "wordlist_en": ["quality education"],
-                "wordlist_no": ["god utdanning"]
             }
         ]
     }

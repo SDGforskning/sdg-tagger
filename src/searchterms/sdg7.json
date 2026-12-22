@@ -1054,8 +1054,8 @@
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["SDG 7", "SDGs 7", "SDG7", "sustainable development goal 7"],
-                "wordlist_no": ["SDG 7", "SDG7", "bærekraftsmål 7", "berekraftsmål 7"]
+                "wordlist_en": ["SDG 7", "SDGs 7", "SDG7", "sustainable development goal 7", "SDG 07", "SDG07", "SDGs 07", "7th SDG"],
+                "wordlist_no": ["SDG 7", "SDG7", "bærekraftsmål 7", "berekraftsmål 7", "SDG 07", "SDG07"]
             },
             {
                 "termlist_name": "termlist7_2",
@@ -1070,16 +1070,16 @@
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["goal 7"],
-                "wordlist_no": ["mål 7"]
+                "wordlist_en": ["goal 7", "goal 07"],
+                "wordlist_no": ["mål 7", "mål 07"]
             },
             {
                 "termlist_name": "termlist7_4",
                 "formatting_rule": "trunc",
                 "na": false,
                 "case": false,
-                "wordlist_en": ["sustainable development goal", "SDG", "goal 7"],
-                "wordlist_no": ["bærekraftsmål", "berekraftsmål", "SDG", "mål 7"]
+                "wordlist_en": ["sustainable development goal", "SDG", "goal 7", "goal 07"],
+                "wordlist_no": ["bærekraftsmål", "berekraftsmål", "SDG", "mål 7", "mål 07"]
             },
             {
                 "termlist_name": "termlist7_5",
